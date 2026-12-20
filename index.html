@@ -21,19 +21,19 @@
 
   <!--cards for programs-->
   <div id="cards">
-    <div id="programs">
-      <h2>Programs!</h2>
+    <h2>Programs!</h2>
+    <div id="programs" class="card-grid">
+      
+      <br><br>
       <!--boba-->
       <hc-card variant="outline" interactive onclick="redirect('https://boba.hackclub.com/')">
-        <img slot="media" src="imgs/boba.svg" alt="Boba Drops illustration">
+        <div slot="media" class="card-logo">
+          <img src="imgs/boba.svg" alt="Boba illustration">
+        </div>
         <h3 class="card-title">Boba Drops</h3>
-        <p class="card-text"><b>Build a website using HTML and CSS, get free boba!</b><br><br>Estimated time: 30-60 minutes.<br> Clubs and America only.</p>
-      </hc-card>
-            
-      <hc-card variant="outline" interactive onclick="redirect('https://swirl.hackclub.com/')">
-        <img slot="media" src="imgs/swirl.svg" alt="Swirl illustration">
-        <h3 class="card-title">Boba Drops</h3>
-        <p class="card-text"><b>Build a website using HTML and CSS, get free boba!</b><br><br>Estimated time: 30-60 minutes.<br> Clubs and America only.</p>
+        <p class="card-text">Build a website using HTML and CSS, get free boba!</p>
+        <br><br>
+        <p class="card-meta">Estimated time: 30-60 minutes.<br> Clubs and America only.</p>
       </hc-card>
     </div>
   </div>
