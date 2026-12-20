@@ -24,7 +24,7 @@ hc-card .card-logo img {
   object-fit: contain;
 }
 
-#card-title {
+.card-title {
   display: block;
   width: 100%;
   text-align: center !important;
@@ -101,5 +101,5 @@ hc-callout {
 
 #cards h2 {
   margin-top: 0px;
-  margin-bottom: 16;
+  margin-bottom: 16px;
 }
