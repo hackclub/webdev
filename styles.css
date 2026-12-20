@@ -38,12 +38,31 @@ hc-card .card-logo img {
 }
 
 .card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 24px 48px;
+} 
+
+.card-grid hc-card {
+  flex: 1 1 300px;
+  max-width: calc(33.333% - 16px);
+  box-sizing: border-box;
+}
+
+@media (max-width: 996px) {
+  .card-grid hc-card {
+    max-width: calc(50% - 12px);
+  }
+}
+
+@media (max-width: 672px) {
+  .card-grid hc-card {
+    max-width: 100%;
+  }
 }
 
 .ultratitle {
