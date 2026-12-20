@@ -42,10 +42,10 @@ hc-card .card-logo img {
   flex-wrap: wrap;
   justify-content: center;
   gap: 24px;
-  max-width: 1280px;
+  max-width: 1460px;
   margin: 0 auto;
   padding: 0 24px 48px;
-} 
+}
 
 .card-grid hc-card {
   flex: 1 1 300px;
@@ -82,8 +82,24 @@ hc-card .card-logo img {
   margin-top: 12px;
 }
 
+.card-text {
+  min-height: 6rem;
+}
+
 hc-card.glow {
   display: block;
   border-radius: 16px;
   box-shadow: 0 0 24px 4px rgba(236, 55, 80, 0.45);
+}
+
+hc-callout {
+  display: block;
+  width: fit-content;
+  max-width: 600px;
+  margin: 0 auto 36px;
+}
+
+#cards h2 {
+  margin-top: 0px;
+  margin-bottom: 16;
 }

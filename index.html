@@ -23,6 +23,8 @@
   <!--cards for programs-->
   <div id="cards">
     <h2>Programs!</h2>
+
+    <hc-callout heading="Note">Most of these are made for clubs. <a href="https://hackclub.com/clubs">Find or start a club here!</a></hc-callout>
     <div id="programs" class="card-grid">
       
       <!--boba-->
@@ -32,7 +34,6 @@
         </div>
         <h3 class="card-title">Boba Drops</h3>
         <p class="card-text">Build a website using HTML and CSS, get free boba! Good starting point for beginners!</p>
-        <br><br>
         <p class="card-meta">Estimated time: 30-60 Minutes.<br> Clubs and America only.</p>
       </hc-card>
 
@@ -43,7 +44,6 @@
         </div>
         <h3 class="card-title">Swirl</h3>
         <p class="card-text">Build an even cooler website with HTML and CSS, add a unique feature like a favicon, and get free ice cream!</p>
-        <br><br>
         <p class="card-meta">Estimated time: 1-2 Hours.<br> Clubs only.</p>
       </hc-card>
 
@@ -54,18 +54,16 @@
         </div>
         <h3 class="card-title">Flavorless</h3>
         <p class="card-text">Build a website using only HTML and JavaScript. No CSS allowed.</p>
-        <br><br>
         <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
       </hc-card>
 
             <!--vibes-->
-      <hc-card variant="outline" interactive data-program="boba" onclick="redirect('https://vibes.hackclub.com/')">
+      <hc-card variant="outline" interactive onclick="redirect('https://vibes.hackclub.com/')">
         <div slot="media" class="card-logo">
           <img src="imgs/vibes.png" alt="Vibes logo">
         </div>
         <h3 class="card-title">Vibes</h3>
         <p class="card-text">Build a website with the help of AI and earn prizes!</p>
-        <br><br>
         <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
       </hc-card>
     </div>
@@ -79,7 +77,6 @@
         </div>
         <h3 class="card-title">Cocoa</h3>
         <p class="card-text">Build your first personal website and make lifelong friends!</p>
-        <br><br>
         <p class="card-meta">January 16-17<br> US and Canada</p>
       </hc-card>
 
@@ -95,7 +92,6 @@
         </div>
         <h3 class="card-title">Make a personal site</h3>
         <p class="card-text">Make your first website from scratch</p>
-        <br><br>
         <p class="card-meta">Estimated time: 1 Hour.<br></p>
       </hc-card>
 
@@ -106,7 +102,6 @@
         </div>
         <h3 class="card-title">WebOS</h3>
         <p class="card-text">Build your very own web operating system!</p>
-        <br><br>
         <p class="card-meta">Estimated time: 3-5 Hours.<br></p>
       </hc-card>
 
@@ -117,7 +112,6 @@
         </div>
         <h3 class="card-title">3D website</h3>
         <p class="card-text">Create a 3D website</p>
-        <br><br>
         <p class="card-meta">Estimated time: 1-2 Hours.<br></p>
       </hc-card>
 
@@ -128,13 +122,26 @@
         </div>
         <h3 class="card-title">AR website</h3>
         <p class="card-text">Craft a website that uses AR!</p>
-        <br><br>
         <p class="card-meta">Estimated time: 30-60 Minutes.<br></p>
       </hc-card>
 
     </div>
   </div>
-
+  <p style="text-align: center;">Made with love (and a bit of boba) by <a href="https://hackclub.enterprise.slack.com/team/U09K59BPM2M">@Jame</a> for Hack Club!</p>
+  <hc-footer>
+    <hc-footer-column heading="Hack Club">
+      <a href="https://hackclub.com/philosophy">Philosophy</a>
+      <a href="https://hackclub.com/team">Team &amp; board</a>
+      <a href="https://hackclub.com/brand">Brand guide</a>
+    </hc-footer-column>
+    <hc-footer-column heading="Resources">
+      <a href="https://hackclub.com/clubs">Clubs</a>
+      <a href="https://hackathons.hackclub.com/">Hackathons</a>
+      <a href="https://hackclub.com/fiscal-sponsorship">HCB</a>
+    </hc-footer-column>
+    </hc-footer>
+    
+  </div>
   <script>
   function redirect(site) {
     window.location.href = site;
