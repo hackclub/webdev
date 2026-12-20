@@ -34,11 +34,11 @@
         </div>
         <h3 class="card-title">Boba Drops</h3>
         <p class="card-text">Build a website using HTML and CSS, get free boba! Good starting point for beginners!</p>
-        <p class="card-meta">Estimated time: 30-60 Minutes.<br> Clubs and America only.</p>
+        <p class="card-meta">Estimated time: 30-60 Minutes.<br> Clubs, US and Canada only.</p>
       </hc-card>
 
             <!--swirl-->
-      <hc-card variant="outline" onclick="redirect('https://swirl.hackclub.com/')">
+      <hc-card variant="outline" interactive onclick="redirect('https://swirl.hackclub.com/')">
         <div slot="media" class="card-logo">
           <img src="imgs/swirl.svg" alt="Swirl illustration">
         </div>
@@ -48,7 +48,7 @@
       </hc-card>
 
                   <!--flavorless-->
-      <hc-card variant="outline" onclick="redirect('https://flavorless.hackclub.com/')">
+      <hc-card variant="outline" interactive onclick="redirect('https://flavorless.hackclub.com/')">
         <div slot="media" class="card-logo">
           <img src="imgs/flavorless.png" alt="Flavorless illustration">
         </div>
@@ -71,13 +71,13 @@
     <h2>Events!</h2>
     <div id="events" class="card-grid">
       <!--cocoa-->
-      <hc-card variant="outline" onclick="redirect('https://cocoa.hackclub.com/')">
+      <hc-card variant="outline" interactive onclick="redirect('https://cocoa.hackclub.com/')">
         <div slot="media" class="card-logo">
           <img src="imgs/cocoa.webp" alt="Cocoa illustration">
         </div>
         <h3 class="card-title">Cocoa</h3>
         <p class="card-text">Build your first personal website and make lifelong friends!</p>
-        <p class="card-meta">January 16-17<br> US and Canada</p>
+        <p class="card-meta">January 16-17, 2027<br> US and Canada</p>
       </hc-card>
 
     </div>
@@ -86,7 +86,7 @@
     <div id="guides" class="card-grid">
 
             <!--Personal site-->
-      <hc-card variant="outline" onclick="redirect('https://workshops.hackclub.com/personal_website/')">
+      <hc-card variant="outline" interactive onclick="redirect('https://workshops.hackclub.com/personal_website/')">
         <div slot="media" class="card-logo">
           <img src="imgs/personal_site.png" alt="Orpheus' personal site">
         </div>
@@ -96,7 +96,7 @@
       </hc-card>
 
       <!--webOS-->
-      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/batch/webOS')">
+      <hc-card variant="outline" interactive onclick="redirect('https://jams.hackclub.com/batch/webOS')">
         <div slot="media" class="card-logo">
           <img src="imgs/webOS.webp" alt="WebOS illustration">
         </div>
@@ -106,9 +106,9 @@
       </hc-card>
 
       <!--3d site-->
-      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/jam/3d-website')">
+      <hc-card variant="outline" interactive onclick="redirect('https://jams.hackclub.com/jam/3d-website')">
         <div slot="media" class="card-logo">
-          <img src="imgs/3dweb.png" alt="#d website illustration">
+          <img src="imgs/3dweb.png" alt="3d website illustration">
         </div>
         <h3 class="card-title">3D website</h3>
         <p class="card-text">Create a 3D website</p>
@@ -116,7 +116,7 @@
       </hc-card>
 
       <!--AR site-->
-      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/jam/web-ar')">
+      <hc-card variant="outline" interactive onclick="redirect('https://jams.hackclub.com/jam/web-ar')">
         <div slot="media" class="card-logo">
           <img src="imgs/AR.webp" alt="AR site demonstration">
         </div>
@@ -127,7 +127,7 @@
 
     </div>
   </div>
-  <p style="text-align: center;">Made with love (and a bit of boba) by <a href="https://hackclub.enterprise.slack.com/team/U09K59BPM2M">@Jame</a> for Hack Club!</p>
+  <p style="text-align: center;">Made with love (and a bit of boba) by <a href="https://github.com/OneJame/">@Jame</a> for Hack Club!</p>
   <hc-footer>
     <hc-footer-column heading="Hack Club">
       <a href="https://hackclub.com/philosophy">Philosophy</a>
@@ -143,7 +143,7 @@
 
   <script>
   function redirect(site) {
-    window.location.href = site;
+    window.open(site, '_blank').focus()
   }
 
   const usZones = [
