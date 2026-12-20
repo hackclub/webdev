@@ -24,16 +24,37 @@
     <h2>Programs!</h2>
     <div id="programs" class="card-grid">
       
-      <br><br>
       <!--boba-->
       <hc-card variant="outline" interactive data-program="boba" onclick="redirect('https://boba.hackclub.com/')">
         <div slot="media" class="card-logo">
           <img src="imgs/boba.svg" alt="Boba illustration">
         </div>
         <h3 class="card-title">Boba Drops</h3>
-        <p class="card-text">Build a website using HTML and CSS, get free boba!</p>
+        <p class="card-text">Build a website using HTML and CSS, get free boba! Good starting point for beginners!</p>
         <br><br>
         <p class="card-meta">Estimated time: 30-60 minutes.<br> Clubs and America only.</p>
+      </hc-card>
+
+            <!--swirl-->
+      <hc-card variant="outline" onclick="redirect('https://swirl.hackclub.com/')">
+        <div slot="media" class="card-logo">
+          <img src="imgs/swirl.svg" alt="Swirl illustration">
+        </div>
+        <h3 class="card-title">Swirl</h3>
+        <p class="card-text">Build an even cooler website with HTML and CSS, add a unique feature like a favicon, and get free ice cream!</p>
+        <br><br>
+        <p class="card-meta">Estimated time: 1-2 Hours.<br> Clubs only.</p>
+      </hc-card>
+
+                  <!--flavorless-->
+      <hc-card variant="outline" onclick="redirect('https://flavorless.hackclub.com/')">
+        <div slot="media" class="card-logo">
+          <img src="imgs/flavorless.png" alt="Flavorless illustration">
+        </div>
+        <h3 class="card-title">Flavorless</h3>
+        <p class="card-text">Build a website using only HTML and JavaScript. No CSS allowed.</p>
+        <br><br>
+        <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
       </hc-card>
     </div>
   </div>
@@ -62,8 +83,6 @@
   try {
       tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""
   } catch (e) {}
-
-  tz = "America/New_York";
 
   if (usZones.includes(tz)) {
     document.querySelector('hc-card[data-program="boba"]')?.classList.add("glow")
