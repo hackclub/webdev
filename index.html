@@ -13,7 +13,7 @@
 <body>
   <div id="topper">
     <!--Li'l hackclub flag logo (can ignore)-->
-    <a href="https://hackclub.com/"><img style="position: absolute; top: 0; left: 10px; border: 0; width: 128px; z-index: 999;" src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club"/></a>
+    <a href="https://hackclub.com/"><img class="flag" style="position: absolute; top: 0; left: 10px; border: 0; width: 128px; z-index: 999;" src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club"/></a>
 
     <!--Text inside the red header thingy-->
     <h1 class="ultratitle"><b>Learn Web Development!</b></h1>
@@ -28,56 +28,61 @@
     <div id="programs" class="card-grid">
       
       <!--boba-->
-      <hc-card variant="outline" interactive data-program="boba" onclick="redirect('https://boba.hackclub.com/')">
+      <hc-card variant="outline" data-program="boba">
         <div slot="media" class="card-logo">
           <img src="imgs/boba.svg" alt="Boba illustration">
         </div>
         <h3 class="card-title">Boba Drops</h3>
         <p class="card-text">Build a website using HTML and CSS, get free boba! Good starting point for beginners!</p>
         <p class="card-meta">Estimated time: 30-60 Minutes.<br> Clubs, US and Canada only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://boba.hackclub.com/" target="_blank">Visit site</hc-button>
       </hc-card>
 
             <!--swirl-->
-      <hc-card variant="outline" interactive onclick="redirect('https://swirl.hackclub.com/')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/swirl.svg" alt="Swirl illustration">
         </div>
         <h3 class="card-title">Swirl</h3>
         <p class="card-text">Build an even cooler website with HTML and CSS, add a unique feature like a favicon, and get free ice cream!</p>
         <p class="card-meta">Estimated time: 1-2 Hours.<br> Clubs only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://swirl.hackclub.com/" target="_blank">Visit site</hc-button>
       </hc-card>
 
                   <!--flavorless-->
-      <hc-card variant="outline" interactive onclick="redirect('https://flavorless.hackclub.com/')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/flavorless.png" alt="Flavorless illustration">
         </div>
         <h3 class="card-title">Flavorless</h3>
         <p class="card-text">Build a website using only HTML and JavaScript. No CSS allowed.</p>
         <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://flavorless.hackclub.com/" target="_blank">Visit site</hc-button>
       </hc-card>
 
             <!--vibes-->
-      <hc-card variant="outline" interactive onclick="redirect('https://vibes.hackclub.com/')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/vibes.png" alt="Vibes logo">
         </div>
         <h3 class="card-title">Vibes</h3>
         <p class="card-text">Build a website with the help of AI and earn prizes!</p>
         <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://vibes.hackclub.com/" target="_blank">Visit site</hc-button>
       </hc-card>
     </div>
 
     <h2>Events!</h2>
     <div id="events" class="card-grid">
       <!--cocoa-->
-      <hc-card variant="outline" interactive onclick="redirect('https://cocoa.hackclub.com/')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/cocoa.webp" alt="Cocoa illustration">
         </div>
         <h3 class="card-title">Cocoa</h3>
         <p class="card-text">Build your first personal website and make lifelong friends!</p>
         <p class="card-meta">January 16-17, 2027<br> US and Canada</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://cocoa.hackclub.com/" target="_blank">Visit site</hc-button>
       </hc-card>
 
     </div>
@@ -86,48 +91,52 @@
     <div id="guides" class="card-grid">
 
             <!--Personal site-->
-      <hc-card variant="outline" interactive onclick="redirect('https://workshops.hackclub.com/personal_website/')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/personal_site.png" alt="Orpheus' personal site">
         </div>
         <h3 class="card-title">Make a personal site</h3>
         <p class="card-text">Make your first website from scratch</p>
         <p class="card-meta">Estimated time: 1 Hour.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://workshops.hackclub.com/personal_website/" target="_blank">Visit site</hc-button>
       </hc-card>
 
       <!--webOS-->
-      <hc-card variant="outline" interactive onclick="redirect('https://jams.hackclub.com/batch/webOS')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/webOS.webp" alt="WebOS illustration">
         </div>
         <h3 class="card-title">WebOS</h3>
         <p class="card-text">Build your very own web operating system!</p>
         <p class="card-meta">Estimated time: 3-5 Hours.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://jams.hackclub.com/batch/webOS" target="_blank">Visit site</hc-button>
       </hc-card>
 
       <!--3d site-->
-      <hc-card variant="outline" interactive onclick="redirect('https://jams.hackclub.com/jam/3d-website')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/3dweb.png" alt="3d website illustration">
         </div>
         <h3 class="card-title">3D website</h3>
         <p class="card-text">Create a 3D website</p>
         <p class="card-meta">Estimated time: 1-2 Hours.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://jams.hackclub.com/jam/3d-website" target="_blank">Visit site</hc-button>
       </hc-card>
 
       <!--AR site-->
-      <hc-card variant="outline" interactive onclick="redirect('https://jams.hackclub.com/jam/web-ar')">
+      <hc-card variant="outline">
         <div slot="media" class="card-logo">
           <img src="imgs/AR.webp" alt="AR site demonstration">
         </div>
         <h3 class="card-title">AR website</h3>
         <p class="card-text">Craft a website that uses AR!</p>
         <p class="card-meta">Estimated time: 30-60 Minutes.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://jams.hackclub.com/jam/web-ar" target="_blank">Visit site</hc-button>
       </hc-card>
 
     </div>
   </div>
-  <p style="text-align: center;">Made with love (and a bit of boba) by <a href="https://github.com/OneJame/">@Jame</a> for Hack Club!</p>
+  <p class="credit" style="text-align: center;">Made with love (and a bit of boba) by <a href="https://github.com/OneJame/">@Jame</a> and the <a href="https://hackclub.com/clubs">Clubs Team</a> for Hack Club!</p>
   <hc-footer>
     <hc-footer-column heading="Hack Club">
       <a href="https://hackclub.com/philosophy">Philosophy</a>
@@ -142,10 +151,6 @@
     </hc-footer>
 
   <script>
-  function redirect(site) {
-    window.open(site, '_blank').focus()
-  }
-
   const usZones = [
     "America/New_York", "America/Chicago", "America/Denver",
     "America/Los_Angeles", "America/Phoenix", "America/Anchorage",

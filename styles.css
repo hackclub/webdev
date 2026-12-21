@@ -103,3 +103,57 @@ hc-callout {
   margin-top: 0px;
   margin-bottom: 16px;
 }
+/* Buttons sit centered at the bottom of each card */
+hc-card hc-button {
+  display: flex;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+/* Link hovers */
+.flag {
+  transform-origin: top left;
+  transition: transform 0.2s ease-out;
+}
+
+a:hover .flag,
+a:focus-visible .flag {
+  transform: rotate(-6deg) scale(1.05);
+}
+
+/* Links change colour and lift slightly on hover */
+hc-callout a,
+.credit a,
+hc-footer a {
+  transition: color 0.15s ease-out, transform 0.15s ease-out;
+}
+
+hc-callout a,
+.credit a {
+  display: inline-block;
+}
+
+hc-callout a:hover,
+hc-callout a:focus-visible,
+.credit a:hover,
+.credit a:focus-visible,
+hc-footer a:hover,
+hc-footer a:focus-visible {
+  color: #ff8c37;
+  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flag,
+  hc-callout a,
+  .credit a,
+  hc-footer a {
+    transition: none;
+  }
+
+  hc-callout a:hover,
+  .credit a:hover,
+  hc-footer a:hover {
+    transform: none;
+  }
+}
