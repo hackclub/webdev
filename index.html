@@ -3,233 +3,178 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hack Club: Web Dev Series</title>
+  <title>Web Dev!</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme@2/dist/hackclub.css" />
+  <script type="module" src="https://unpkg.com/@hackclub/theme@2/dist/hackclub.js"></script>
   <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 </head>
 <body>
-  <a class="brand-banner" href="https://hackclub.com/" target="_blank" rel="noreferrer">
-    <img src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club" />
-  </a>
+  <div id="topper">
+    <!--Li'l hackclub flag logo (can ignore)-->
+    <a href="https://hackclub.com/"><img class="flag" style="position: absolute; top: 0; left: 10px; border: 0; width: 128px; z-index: 999;" src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club"/></a>
 
-  <main class="page-shell">
-    <header class="hero">
-      <p class="eyebrow">Hack Club workshops</p>
-      <h1>Web Dev Series</h1>
-      <p class="hero-copy">Learn web development using guides made by Hack Clubbers, build cool projects, and get rewarded for your work!</p>
-      <p class="hero-copy">These programs are designed for <a target="_blank" rel="noreferrer" href="https://hackclub.com/clubs">Clubs</a>, however, some of them are open to individuals. Take a look at the events website for more details!</p>
-      <p class="hero-copy">Take a look at the <a target="_blank" rel="noreferrer" href="https://clubs.hackclub.com">Clubs Platform</a>, the place where you can <a target="_blank" rel="noreferrer" href="https://clubs.hackclub.com/workshops">apply for workshops</a>, spend coins in the <a target="_blank" rel="noreferrer" href="https://clubs.hackclub.com/shop">Clubs Shop</a> and loads more!</p>
-    </header>
+    <!--Text inside the red header thingy-->
+    <h1 class="ultratitle"><b>Learn Web Development!</b></h1>
+    <p class="subtitle">Learn to build websites, ship cool projects, and get cool prizes!</p>
+  </div>
 
-    <section class="timeline" aria-label="Web development workshop roadmap">
-      <article class="card card-start" style="--card-bg: #C76B0F; --card-accent: #F6D193; --card-text: #FFF6E2;">
-        <img class="card-media" src="./imgs/boba.png" alt="Boba Drops illustration" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">Start here</p>
-            <h2 class="card-title">Boba Drops</h2>
-            <p class="card-copy"><strong>Build a website using HTML and CSS, get free boba!</strong></p>
-            <p class="card-meta">Estimated time: 30-60 minutes</p>
-          </div>
-        </div>
-        <div class="card-actions">
-          <a class="button button-primary" href="https://boba.hackclub.com" target="_blank" rel="noreferrer">Check it out</a>
-        </div>
-      </article>
+  <!--cards for programs-->
+  <div id="cards">
+    <h2>Programs!</h2>
 
-      <div class="connector"><span>↓</span><p>to continue, do this</p></div>
-
-      <article class="card" style="--card-bg: #fde09d; --card-accent: #b875ff; --card-text: #5d5031;">
-        <img class="card-media" src="./imgs/swirl.svg" alt="Swirl illustration" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">Continue here</p>
-            <h2 class="card-title">Swirl</h2>
-            <p class="card-copy"><strong>Build an even cooler website with HTML and CSS, add a unique feature like a favicon, and get free ice cream!</strong></p>
-            <p class="card-meta">Estimated time: 1-2 hours</p>
-          </div>
-        </div>
-        <div class="card-actions">
-          <a class="button button-primary" href="https://swirl.hackclub.com" target="_blank" rel="noreferrer">Check it out</a>
-        </div>
-      </article>
-
-      <div class="connector"><span>↓</span><p>or choose a different path</p></div>
-
-      <article class="card" style="--card-bg: #ffcc00; --card-accent: #111; --card-text: #1a1a1a;">
-        <img class="card-media" src="./imgs/toppings.png" alt="Toppings illustration" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">Alternate track</p>
-            <h2 class="card-title">Toppings</h2>
-            <p class="card-copy"><strong>Add some extra flavor to your website with CSS and get toppings for your ice cream or boba!</strong></p>
-            <p class="card-meta">Estimated time: 30-60 minutes</p>
-          </div>
-        </div>
-        <div class="card-actions">
-          <a class="button button-primary" href="https://toppings.hackclub.com" target="_blank" rel="noreferrer">Check it out</a>
-        </div>
-      </article>
-
-      <div class="connector"><span>↓</span><p>if you want HTML plus JavaScript</p></div>
-
-      <article class="card" style="--card-bg: #ffffff; --card-accent: #111; --card-text: #111;">
-        <img class="card-media card-media-contain" src="./imgs/flavorless.png" alt="Flavorless logo" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">JavaScript starter</p>
-            <h2 class="card-title">Flavorless</h2>
-            <p class="card-copy"><strong>Build a website using only HTML and JavaScript. No <s>CSS</s> allowed.</strong></p>
-            <p class="card-meta">Estimated time: 1 hour</p>
-          </div>
-        </div>
-        <div class="card-actions">
-          <a class="button button-primary" href="https://flavorless.hackclub.com/?utm_source=webdev" target="_blank" rel="noreferrer">Check it out</a>
-        </div>
-      </article>
-
+    <hc-callout heading="Note">Most of these are made for clubs. <a href="https://hackclub.com/clubs">Find or start a club here!</a></hc-callout>
+    <div id="programs" class="card-grid">
       
-
-      <div class="notice">
-        <h3>Old events</h3>
-        <p>The following events are currently not running. Stay tuned for updates, they may come back!.</p>
-      </div>
-      
-      <div class="connector"><span>↓</span><p>JavaScript Track</p></div>
-
-      <article class="card" style="--card-bg: #f8b84f; --card-accent: #715547; --card-text: #1a1a1a;">
-        <img class="card-media card-media-muted" src="./imgs/waffles.jpg" alt="Waffles illustration" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">JavaScript practice</p>
-            <h2 class="card-title">Waffles</h2>
-            <p class="card-copy"><strong>Make a website that uses JavaScript, and get free waffles!</strong></p>
-            <p class="card-meta">Estimated time: 2 hours</p>
-          </div>
+      <!--boba-->
+      <hc-card variant="outline" data-program="boba">
+        <div slot="media" class="card-logo">
+          <img src="imgs/boba.svg" alt="Boba illustration">
         </div>
-        <div class="card-actions">
-          <a class="button button-primary button-disabled" href="https://waffles.hackclub.com" target="_blank" rel="noreferrer">Check it out</a>
+        <h3 class="card-title">Boba Drops</h3>
+        <p class="card-text">Build a website using HTML and CSS, get free boba! Good starting point for beginners!</p>
+        <p class="card-meta">Estimated time: 30-60 Minutes.<br> Clubs, US and Canada only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://boba.hackclub.com/" target="_blank">Visit site</hc-button>
+      </hc-card>
+
+            <!--swirl-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/swirl.svg" alt="Swirl illustration">
         </div>
-      </article>
+        <h3 class="card-title">Swirl</h3>
+        <p class="card-text">Build an even cooler website with HTML and CSS, add a unique feature like a favicon, and get free ice cream!</p>
+        <p class="card-meta">Estimated time: 1-2 Hours.<br> Clubs only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://swirl.hackclub.com/" target="_blank">Visit site</hc-button>
+      </hc-card>
 
-      <div class="connector"><span>↓</span><p>React Track</p></div>
-
-      <article class="card" style="--card-bg: #112a4f; --card-accent: #61DBFB; --card-text: #fff;">
-        <img class="card-media card-media-muted" src="./imgs/reactive.png" alt="Reactive illustration" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">React</p>
-            <h2 class="card-title">Reactive</h2>
-            <p class="card-copy"><strong>Make a website using the React framework, and get a free domain to host it!</strong></p>
-            <p class="card-meta">Estimated time: 3 hours</p>
-          </div>
+                  <!--flavorless-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/flavorless.png" alt="Flavorless illustration">
         </div>
-        <div class="card-actions">
-          <a class="button button-primary button-disabled" href="https://reactive.hackclub.dev" target="_blank" rel="noreferrer">Check it out</a>
+        <h3 class="card-title">Flavorless</h3>
+        <p class="card-text">Build a website using only HTML and JavaScript. No CSS allowed.</p>
+        <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://flavorless.hackclub.com/" target="_blank">Visit site</hc-button>
+      </hc-card>
+
+            <!--vibes-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/vibes.png" alt="Vibes logo">
         </div>
-      </article>
+        <h3 class="card-title">Vibes</h3>
+        <p class="card-text">Build a website with the help of AI and earn prizes!</p>
+        <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://vibes.hackclub.com/" target="_blank">Visit site</hc-button>
+      </hc-card>
+    </div>
 
-      <div class="connector"><span>↓</span><p>3D track</p></div>
-
-      <article class="card card-muted" style="--card-bg: #c70014; --card-accent: #fff; --card-text: #fff;">
-        <img class="card-media card-media-muted" src="./imgs/polygon.png" alt="Polygon illustration" />
-      
-        <div class="card-body">
-          <div>
-            <p class="card-label">3D track</p>
-            <h2 class="card-title">Polygon</h2>
-            <p class="card-copy"><strong>Build a 3D website using three.js and get a grant to go watch your favourite movies!</strong></p>
-            <p class="card-meta">Estimated time: 1-4 hours</p>
-          </div>
-        <div class="card-actions">
-          <a class="button button-primary button-disabled" aria-disabled="true" href="https://polygon.hackclub.com" target="_blank" rel="noopener noreferrer">Check it out</a>
+    <h2>Events!</h2>
+    <div id="events" class="card-grid">
+      <!--cocoa-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/cocoa.webp" alt="Cocoa illustration">
         </div>
-      </article>
+        <h3 class="card-title">Cocoa</h3>
+        <p class="card-text">Build your first personal website and make lifelong friends!</p>
+        <p class="card-meta">January 16-17, 2027<br> US and Canada</p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://cocoa.hackclub.com/" target="_blank">Visit site</hc-button>
+      </hc-card>
 
-      <div class="connector"><span>↓</span><p>if you want a CSS framework</p></div>
+    </div>
 
-      <article class="card card-muted" style="--card-bg: #c10007; --card-accent: #ffdf20; --card-text: #fff;">
-        <img class="card-media card-media-muted" src="./imgs/grub.png" alt="Grub illustration" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">Paused</p>
-            <h2 class="card-title">Grub</h2>
-            <p class="card-copy"><strong>Build a website using the Tailwind CSS framework, and get free junk food!</strong></p>
-            <p class="card-meta">Estimated time: 1-2 hours</p>
-          </div>
+    <h2>Guides!</h2>
+    <div id="guides" class="card-grid">
+
+            <!--Personal site-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/personal_site.png" alt="Orpheus' personal site">
         </div>
-        <div class="card-actions">
-          <a class="button button-primary button-disabled" aria-disabled="true" href="https://grub.hackclub.com" target="_blank" rel="noreferrer">Check it out</a>
+        <h3 class="card-title">Make a personal site</h3>
+        <p class="card-text">Make your first website from scratch</p>
+        <p class="card-meta">Estimated time: 1 Hour.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://workshops.hackclub.com/personal_website/" target="_blank">Visit site</hc-button>
+      </hc-card>
+
+      <!--webOS-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/webOS.webp" alt="WebOS illustration">
         </div>
-      </article>
+        <h3 class="card-title">WebOS</h3>
+        <p class="card-text">Build your very own web operating system!</p>
+        <p class="card-meta">Estimated time: 3-5 Hours.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://jams.hackclub.com/batch/webOS" target="_blank">Visit site</hc-button>
+      </hc-card>
 
-      <div class="connector"><span>↓</span><p>if you want to take trip to the zoo, try</p></div>
-
-      <article class="card card-muted" style="--card-bg: #103D10; --card-accent: #408000; --card-text: #fff;">
-        <img class="card-media card-media-muted" src="./imgs/zoo.png" alt="Zoo logo" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">Paused</p>
-            <h2 class="card-title">Zoo</h2>
-            <p class="card-copy"><strong>Make an animal-themed SvelteKit site, get plushies and stickers!</strong></p>
-            <p class="card-meta">Estimated time: 1-2 hours</p>
-          </div>
+      <!--3d site-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/3dweb.png" alt="3d website illustration">
         </div>
-        <div class="card-actions">
-          <span class="button button-disabled" aria-disabled="true">Check it out</span>
+        <h3 class="card-title">3D website</h3>
+        <p class="card-text">Create a 3D website</p>
+        <p class="card-meta">Estimated time: 1-2 Hours.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://jams.hackclub.com/jam/3d-website" target="_blank">Visit site</hc-button>
+      </hc-card>
+
+      <!--AR site-->
+      <hc-card variant="outline">
+        <div slot="media" class="card-logo">
+          <img src="imgs/AR.webp" alt="AR site demonstration">
         </div>
-      </article>
+        <h3 class="card-title">AR website</h3>
+        <p class="card-text">Craft a website that uses AR!</p>
+        <p class="card-meta">Estimated time: 30-60 Minutes.<br></p>
+        <hc-button slot="footer" variant="red" size="sm" arrow href="https://jams.hackclub.com/jam/web-ar" target="_blank">Visit site</hc-button>
+      </hc-card>
 
-      <div class="connector"><span>↓</span><p>team mode</p></div>
+    </div>
+  </div>
+  <p class="credit" style="text-align: center;">Made with love (and a bit of boba) by <a href="https://github.com/OneJame/">@Jame</a> and the <a href="https://hackclub.com/clubs">Clubs Team</a> for Hack Club!</p>
+  <hc-footer>
+    <hc-footer-column heading="Hack Club">
+      <a href="https://hackclub.com/philosophy">Philosophy</a>
+      <a href="https://hackclub.com/team">Team &amp; board</a>
+      <a href="https://hackclub.com/brand">Brand guide</a>
+    </hc-footer-column>
+    <hc-footer-column heading="Resources">
+      <a href="https://hackclub.com/clubs">Clubs</a>
+      <a href="https://hackathons.hackclub.com/">Hackathons</a>
+      <a href="https://hackclub.com/fiscal-sponsorship">HCB</a>
+    </hc-footer-column>
+    </hc-footer>
 
-      <article class="card card-muted" style="--card-bg: #f9e0bc; --card-accent: #c2680e; --card-text: #714312;">
-        <img class="card-media card-media-muted" src="./imgs/boba-olympics.svg" alt="Boba Olympics logo" />
-        <div class="card-body">
-          <div>
-            <p class="card-label">Paused</p>
-            <h2 class="card-title">Boba Olympics</h2>
-            <p class="card-copy"><strong>Work as a team to build hand-made sites, win prizes!</strong></p>
-            <p class="card-meta">Estimated time: 2+ hours</p>
-          </div>
-        </div>
-        <div class="card-actions">
-          <span class="button button-disabled" aria-disabled="true">Check it out</span>
-        </div>
-      </article>
-    </section>
-  
-    <div class="connector"><span>↓</span><p>if you want backend</p></div>
+  <script>
+  const usZones = [
+    "America/New_York", "America/Chicago", "America/Denver",
+    "America/Los_Angeles", "America/Phoenix", "America/Anchorage",
+    "America/Detroit", "America/Boise", "America/Adak",
+    "America/Juneau", "America/Nome", "America/Sitka", "America/Yakutat",
+    "America/Menominee", "America/North_Dakota/Center",
+    "America/North_Dakota/New_Salem", "America/North_Dakota/Beulah",
+    "America/Indiana/Indianapolis", "America/Indiana/Knox",
+    "America/Indiana/Marengo", "America/Indiana/Petersburg",
+    "America/Indiana/Tell_City", "America/Indiana/Vevay",
+    "America/Indiana/Vincennes", "America/Indiana/Winamac",
+    "America/Kentucky/Louisville", "America/Kentucky/Monticello",
+    "Pacific/Honolulu"
+  ];
 
-    <article class="card card-muted" style="--card-bg: #4E9CDB; --card-accent: #fff; --card-text: #fff;">
-      <img class="card-media card-media-muted" src="./imgs/slushies.png" alt="Slushies illustration" />
-      <div class="card-body">
-        <div>
-          <p class="card-label">Paused</p>
-          <h2 class="card-title">Slushies</h2>
-          <p class="card-copy"><strong>Make a web app using the Flask backend framework, and get a slushie or any food item!</strong></p>
-          <p class="card-meta">Estimated time: 1-3 hours</p>
-        </div>
-      </div>
-      <div class="card-actions">
-        <a class="button button-disabled" aria-disabled="true" href="https://slushies.hackclub.com" target="_blank" rel="noreferrer">Check it out</a>
-      </div>
-    </article>
-    
-      <div class="fulfillment-note">
-        <h3>Running a workshop?</h3>
-        <p>Send a message in <a href="https://app.slack.com/client/E09V59WQY1E/C02PA5G01ND" target="_blank" rel="noreferrer">#leaders</a> and we will help you get the We Ships that same day.</p>
-      </div>
+  let tz = "";
+  try {
+      tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""
+  } catch (e) {}
 
-      <div class="fulfillment-note">
-        <h3>Start a club</h3>
-        <p>Want to run a Hack Club at your school? <a href="https://apply.hackclub.com/" target="_blank" rel="noreferrer">Apply right here!</a></p>
-      </div>
-    </section>
-  </main>
+  if (usZones.includes(tz)) {
+    document.querySelector('hc-card[data-program="boba"]')?.classList.add("glow")
+  }
+</script>
 
-  <footer class="footer">
-    <p>Made with a ridiculous amount of Boba, Creemees with sprinkles, Hamburgers, Waffles, Popcorn, and a little more boba by <a href="https://hackclub.com" target="_blank" rel="noreferrer">Hack Club</a>.</p>
-  </footer>
+
 </body>
-</html>
